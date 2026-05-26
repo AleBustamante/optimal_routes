@@ -1,0 +1,11 @@
+--- Resumen de Imputación de Maxspeed ---
+Registros totales en el CSV: 588902
+Velocidades imputadas con éxito: 522677
+Casos sin mediana (dejados en 0 para revisión manual): 1170
+
+Tipos de vía (fclass) que no tienen ninguna velocidad registrada en el dataset para sacar mediana:
+ - cycleway (560 registros)
+ - track_grade1 (583 registros)
+ - bridleway (14 registros)
+ - unknown (8 registros)
+ - busway (5 registros)
